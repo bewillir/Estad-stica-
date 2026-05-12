@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Examen Estadística - Cristhian Camilo Peña</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: "Segoe UI", sans-serif;
+    background:#0d1117;
+    color:#e6edf3;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg,#161b22,#21262d);
+    padding:80px 20px;
+    text-align:center;
+    border-bottom:1px solid #30363d;
+}
+
+header h1{
+    font-size:3rem;
+    color:#58a6ff;
+}
+
+header p{
+    margin-top:10px;
+    color:#8b949e;
+    font-size:1.1rem;
+}
+
+nav{
+    background:#161b22;
+    padding:15px;
+    position:sticky;
+    top:0;
+    border-bottom:1px solid #30363d;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:#58a6ff;
+    font-weight:bold;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.card{
+    background:#161b22;
+    border:1px solid #30363d;
+    border-radius:14px;
+    padding:30px;
+    margin-bottom:30px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2{
+    color:#58a6ff;
+    margin-bottom:20px;
+}
+
+h3{
+    color:#79c0ff;
+    margin:20px 0 10px;
+}
+
+.code{
+    background:#0d1117;
+    border-left:4px solid #58a6ff;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+    font-family:monospace;
+    overflow-x:auto;
+}
+
+ul{
+    margin-left:20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #30363d;
+    color:#8b949e;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📘 Examen Resuelto</h1>
+    <p>Probabilidad y Estadística Inferencial</p>
+    <p><strong>Cristhian Camilo Peña</strong></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#p1">Pregunta 1</a></li>
+        <li><a href="#p2">Pregunta 2</a></li>
+        <li><a href="#p3">Pregunta 3</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+<section class="card" id="p1">
+<h2>1) Teorema Central del Límite</h2>
+
+<p>
+La afirmación es incorrecta. La distribución de la población no cambia cuando aumenta el tamaño de la muestra.
+</p>
+
+<p>
+El Teorema Central del Límite establece que:
+</p>
+
+<div class="code">
+Cuando el tamaño de la muestra aumenta, la distribución de las medias muestrales tiende a una distribución normal.
+</div>
+
+<h3>¿Qué cambia cuando aumenta n?</h3>
+
+<ul>
+<li>La distribución de medias se vuelve más normal.</li>
+<li>El error estándar disminuye.</li>
+<li>Las estimaciones son más precisas.</li>
+</ul>
+
+<div class="code">
+Error estándar = σ / √n
+</div>
+
+</section>
+
+<section class="card" id="p2">
+<h2>2) Prueba de hipótesis</h2>
+
+<h3>Datos</h3>
+
+<ul>
+<li>μ₀ = 850 ms</li>
+<li>n = 18</li>
+<li>α = 0.05</li>
+<li>σ desconocida</li>
+</ul>
+
+<p>
+Como la desviación estándar poblacional es desconocida y la muestra es pequeña, se utiliza una prueba t de Student.
+</p>
+
+<h3>Hipótesis</h3>
+
+<div class="code">
+H₀: μ = 850
+</div>
+
+<div class="code">
+H₁: μ &lt; 850
+</div>
+
+<p>
+Es una prueba de cola izquierda porque se quiere comprobar si la pastilla reduce el tiempo de reacción.
+</p>
+
+<h3>Grados de libertad</h3>
+
+<div class="code">
+gl = n - 1 = 17
+</div>
+
+<h3>Valor crítico</h3>
+
+<div class="code">
+t crítico = -1.740
+</div>
+
+<p>
+El ejercicio no proporciona la media muestral ni la desviación estándar, por lo tanto no es posible calcular el estadístico t final.
+</p>
+
+<div class="code">
+t = (x̄ - μ₀) / (s / √n)
+</div>
+
+</section>
+
+<section class="card" id="p3">
+<h2>3) Intervalo de confianza</h2>
+
+<h3>Datos</h3>
+
+<ul>
+<li>n = 400</li>
+<li>x = 312</li>
+</ul>
+
+<h3>Proporción muestral</h3>
+
+<div class="code">
+p̂ = 312 / 400 = 0.78
+</div>
+
+<h3>Valor Z</h3>
+
+<div class="code">
+Z = 1.96
+</div>
+
+<h3>Error estándar</h3>
+
+<div class="code">
+√[(0.78)(0.22)/400] = 0.0207
+</div>
+
+<h3>Margen de error</h3>
+
+<div class="code">
+E = 1.96(0.0207) = 0.0406
+</div>
+
+<h3>Intervalo de confianza</h3>
+
+<div class="code">
+IC = (0.7394 , 0.8206)
+</div>
+
+<p>
+Con un 95% de confianza, la proporción verdadera de clientes cumplidos está entre 73.94% y 82.06%.
+</p>
+
+</section>
+
+</div>
+
+<footer>
+    © 2026 - Proyecto académico de Estadística
+</footer>
+
+</body>
+</html>
